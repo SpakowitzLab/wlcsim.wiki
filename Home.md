@@ -10,7 +10,7 @@ Welcome to the BasicWLC wiki!
 ### Use switches (to be implemented)
 1. Turn on/off Brownian Fluctuations
 1. Turn on/off interactions
-**1. Turn on/off hydrodynamic interactions**
+1. ** Turn on/off hydrodynamic interactions**
 
 ### Model switch (to be improved)
 1. Inextensible Worm-like Chain (iwlc) when l_0/l_p <= 0.02
