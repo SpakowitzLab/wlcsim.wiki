@@ -1,8 +1,8 @@
 Welcome to the BasicWLC wiki!
 
-# General Copolymer Simulation (Equilibrium)
+## General Copolymer Simulation (Equilibrium)
 
-# General Polymer Simulation (Equilibrium + Dynamics)
+## General Polymer Simulation (Equilibrium + Dynamics)
 ### Flow of the simulation
 1. Perform MC initiatization
 1. Either (1) MC sampling or (2) Brownian Dynamics simulation
