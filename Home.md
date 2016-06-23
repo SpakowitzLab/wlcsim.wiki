@@ -14,9 +14,7 @@ Welcome to the BasicWLC wiki!
 
 ### Model switch
 1. Inextensible Worm-like Chain (iwlc) when l_0/l_p <= 0.02
-* implemented for MC Simulation
-* mostly in Brownian Dynamics (to be improved)
+(implemented for MC Simulation, mostly in Brownian Dynamics)
 1. Shearable-stretchable Worm-like Chain (sswlc) when 0.02< l_0/l_p <= 20
-* implemented for both MC Simulation and Brownian Dynamics 
-1. Rouse Chain
-* implemented for both MC Simulation and Brownian Dynamics 
+(implemented for both MC Simulation and Brownian Dynamics)
+1. Rouse Chain (implemented for both MC Simulation and Brownian Dynamics)
