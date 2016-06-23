@@ -10,11 +10,11 @@ Welcome to the BasicWLC wiki!
 ### Use switches (to be implemented)
 1. Turn on/off Brownian Fluctuations
 1. Turn on/off interactions
-1. Turn on/off hydrodynamic interactions
+**1. Turn on/off hydrodynamic interactions**
 
 ### Model switch (to be improved)
 1. Inextensible Worm-like Chain (iwlc) when l_0/l_p <= 0.02
-(implemented for MC Simulation, mostly in Brownian Dynamics)
+(implemented for MC Simulation, **mostly in Brownian Dynamics**)
 1. Shearable-stretchable Worm-like Chain (sswlc) when 0.02< l_0/l_p <= 20
 (implemented for both MC Simulation and Brownian Dynamics)
 1. Rouse Chain (implemented for both MC Simulation and Brownian Dynamics)
